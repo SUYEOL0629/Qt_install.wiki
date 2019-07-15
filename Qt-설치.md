@@ -27,7 +27,11 @@ Account 안하면 안된다고 한다. 다른 분은 Skip해도 된다고 했지
 
 5. 환경추가
 설치완료후 1) .bashrc 파일 수정 (/home 디레토리) 2) 마지막 줄에 아래뇽을 추가한다. 3) 패스 환경 추가 4) qt 버전 확인, 버전이 다르다면 apt-get remove 명령으로 qt 제거
+
 (1) gedit ~/.bashrc
+
 (2) export PATH=/home/yeol/Qt5/5.13.0/gcc_64/bin/:/home/webnatues/Qt5/Tools/QtCreator/bin/:$PATH
+
 (3) source ~/.bashrc
+
 (4) qmake -version
